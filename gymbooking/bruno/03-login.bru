@@ -1,0 +1,23 @@
+meta {
+  name: 03 - Se connecter
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+headers {
+  content-type: application/json
+  accept: application/json
+}
+
+body:json {
+  {
+    "email": "alice@gymbooking.test",
+    "password": "Password123!"
+  }
+}

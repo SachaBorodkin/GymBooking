@@ -1,0 +1,19 @@
+meta {
+  name: 07 - Annuler ma reservation
+  type: http
+  seq: 7
+}
+
+delete {
+  url: {{baseUrl}}/reservations/{{reservationId}}
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+headers {
+  accept: application/json
+}

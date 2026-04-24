@@ -1,0 +1,24 @@
+meta {
+  name: 02 - Creer un compte
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/auth/register
+  body: json
+  auth: none
+}
+
+headers {
+  content-type: application/json
+  accept: application/json
+}
+
+body:json {
+  {
+    "name": "Nouveau Membre",
+    "email": "newmember@gymbooking.test",
+    "password": "Password123!"
+  }
+}

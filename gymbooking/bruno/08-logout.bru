@@ -1,0 +1,19 @@
+meta {
+  name: 08 - Se deconnecter
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/auth/logout
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+headers {
+  accept: application/json
+}
